@@ -159,5 +159,16 @@ Number of Images per class: Minimum of 250 images
 
 
 ## E. Model Testing
-<img src="Model_testing/Black_Magic.jpg" width="300">
+<img src="Model_testing/Black_Magic.png" width="300">
+<img src="Model_testing/Black_Coral.png" width="300">
+<img src="Model_testing/Green_Velvet.png" width="300">
+<img src="Model_testing/Hilo_Beauty.png" width="300">
+<img src="Model_testing/Illustris.png" width="300">
+<img src="Model_testing/Metallica.png" width="300">
+<img src="Model_testing/Mojito.png" width="300">
+<img src="Model_testing/Nancy's Revenge.png" width="300">
+<img src="Model_testing/Redemption.png" width="300">
+<img src="Model_testing/White_Lava" width="300">
+
+
 
