@@ -158,4 +158,6 @@ Number of Images per class: Minimum of 250 images
 
 
 
-## Model Testing
+## E. Model Testing
+<img src="Model_testing/Black_Magic.jpg" width="300">
+
