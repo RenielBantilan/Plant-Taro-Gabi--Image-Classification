@@ -45,8 +45,7 @@ Scientific Name: Colocasia esculenta 'Mojito'
 Description: Famous for its unique and unpredictable splotchy variegation. Each green leaf is randomly spotted and streaked with shades of purple, black, and cream, making every plant truly
 
 ### 7. Blue Hawaii
-image 
-
+<img src="Images/Blue_Hawaii.jpg" width="300">
 Common Name: Blue Hawaii Elephant Ear
 Scientific Name: Colocasia esculenta 'Blue Hawaii'
 Description: This cultivar stands out with its dusty blue-green leaves and prominent purple veins. The striking contrast between the leaf color and the dark purple stems adds to its tropical allure.
