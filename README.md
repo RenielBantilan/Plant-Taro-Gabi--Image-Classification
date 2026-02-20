@@ -137,7 +137,14 @@ Number of Images per class: Minimum of 250 images
 
 
 ## D. Model Evaluation
+### Confusion matrix
+<img src="Model_Evaluation/confusion_matrix.png" width="300">
 
+### Accuracy per class
+<img src="Model_Evaluation/accuracy_per_class.png" width="300">
+
+### Overall model accuracy
+<img src="Model_Evaluation/overall_model_accuracy.png" width="300">
 
 
 ## E. Model Testing
