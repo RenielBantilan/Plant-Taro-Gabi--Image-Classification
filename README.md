@@ -1,201 +1,176 @@
+# Ornamental Elephant Ear Image Classification
+
 <div align="center">
-
-<!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2d4a2d&height=200&section=header&text=Ornamental%20Elephant%20Ear&fontSize=38&fontColor=d4e8cc&animation=fadeIn&fontAlignY=38&desc=Image%20Classifier%20%C2%B7%20Machine%20Learning%20%C2%B7%20Botanical%20Classification&descAlignY=58&descColor=7a9e72" width="100%"/>
-
-<!-- Badges -->
-<br/>
-
-![Accuracy](https://img.shields.io/badge/Training%20Accuracy-100%25-4a6741?style=for-the-badge&labelColor=1a2e1a)
-![Classes](https://img.shields.io/badge/Plant%20Classes-20-7a9e72?style=for-the-badge&labelColor=1a2e1a)
-![Images](https://img.shields.io/badge/Images%20per%20Class-250%2B-a8c89e?style=for-the-badge&labelColor=1a2e1a)
-![Platform](https://img.shields.io/badge/Platform-Teachable%20Machine-c9a84c?style=for-the-badge&labelColor=1a2e1a)
-
-<br/>
-
-> *A machine learning model trained to identify **20 distinct species and cultivars** of*
-> *Alocasia and Colocasia from a single photograph.*
-
+  
+  **A machine learning model to identify 20 distinct species and cultivars of Alocasia and Colocasia**
+  
+  [![Model Accuracy](https://img.shields.io/badge/Model%20Accuracy-100%25-brightgreen)]()
+  [![Images per Class](https://img.shields.io/badge/Images%20per%20Class-250+-blue)]()
+  [![Teachable Machine](https://img.shields.io/badge/Trained%20on-Teachable%20Machine-orange)]()
+  
 </div>
 
 ---
 
-## 🌿 Table of Contents
-
-- [Overview](#-overview)
+## 📋 Table of Contents
+- [Project Overview](#-project-overview)
 - [Plant Species Gallery](#-plant-species-gallery)
-- [Model Training](#-model-training)
-- [Evaluation & Results](#-evaluation--results)
-- [Real-World Testing](#-real-world-testing)
+- [Model Training Details](#-model-training-details)
+- [Model Evaluation](#-model-evaluation)
+- [Model Testing](#-model-testing)
 - [Reflection & Analysis](#-reflection--analysis)
 
 ---
 
-## 🌱 Overview
+## 🌿 Project Overview
 
-This image classifier uses a model trained on the **Teachable Machine** platform to accurately identify **20 distinct species and cultivars** of Ornamental Elephant Ear plants.
+This project utilizes a machine learning model, trained on the **Teachable Machine** platform, to accurately identify 20 distinct species and cultivars of Ornamental Elephant Ear plants (primarily from the genera *Alocasia* and *Colocasia*).
 
-By recognizing unique patterns, colors, and leaf shapes, the model provides gardeners, botanists, and plant enthusiasts a quick, accessible tool for identification from a simple photograph — promoting deeper engagement with tropical horticulture.
-
----
-
-## 🍃 Plant Species Gallery
-
-<details>
-<summary><strong>Click to expand all 20 varieties</strong></summary>
-
-<br/>
-
-| # | Common Name | Scientific Name | Description |
-|---|-------------|-----------------|-------------|
-| 01 | **Black Coral** | *Colocasia esculenta* 'Black Coral' | Dramatic, deep purple-black leaves with a glossy, metallic sheen |
-| 02 | **Black Magic** | *Colocasia esculenta* 'Black Magic' | Large, heart-shaped leaves maturing to a velvety purple-black |
-| 03 | **White Lava** | *Colocasia esculenta* 'White Lava' | Dark green leaves with a creamy-white central "lava flow" variegation |
-| 04 | **Redemption** | *Alocasia* 'Redemption' | Striking variegation with dark/light greens, silver, and creamy-white |
-| 05 | **Coffee Cups** | *Colocasia esculenta* 'Coffee Cups' | Cupped leaves that hold water; deep green with purple markings |
-| 06 | **Mojito** | *Colocasia esculenta* 'Mojito' | Unpredictable splotchy variegation in purple, black, and cream |
-| 07 | **Blue Hawaii** | *Colocasia esculenta* 'Blue Hawaii' | Dusty blue-green leaves with prominent purple veins |
-| 08 | **Badjang** | *Colocasia gigantea* cultivar | Huge, robust stature with enormous solid green leaves |
-| 09 | **Pink China** | *Colocasia esculenta* 'Pink China' | Matte green leaves contrasted by bright pink leaf stalks (petioles) |
-| 10 | **Illustris** | *Colocasia esculenta* 'Illustris' | Black-green leaves with bright green veins and a "painted" effect |
-| 11 | **Metallica** | *Alocasia* 'Metallica' | Thick, leathery leaves with a distinct metallic steely-blue sheen |
-| 12 | **Fontanesii** | *Colocasia esculenta* 'Fontanesii' | Dramatic jet-black stems holding large, glossy green leaves |
-| 13 | **Green Velvet** | *Alocasia* 'Green Velvet' | Rich deep green, velvety heart-shaped leaves with pale veins |
-| 14 | **Hilo Beauty** | *Alocasia* 'Hilo Beauty' | Random speckling of creamy-white on a dark green background |
-| 15 | **Waikiki** | *Colocasia esculenta* 'Waikiki' | Chartreuse to golden-yellow leaves with a dark burgundy center |
-| 16 | **Pharaoh's Mask** | *Alocasia* 'Pharaoh's Mask' | Elongated leaves with silvery-green veins resembling ancient art |
-| 17 | **Nancy's Revenge** | *Colocasia esculenta* 'Nancy's Revenge' | Creamy white/yellow leaf centers contrasting with dark green edges |
-| 18 | **Lime Zinger** | *Xanthosoma sagittifolium* 'Lime Zinger' | Bright, electrifying chartreuse leaves for a neon color pop |
-| 19 | **Elena** | *Colocasia esculenta* 'Elena' | Deep, dark purple velvety leaves; compact and vigorous grower |
-| 20 | **Regal Shields** | *Alocasia* 'Regal Shields' | Dark purple-green shield leaves with a metallic sheen and light veins |
-
-</details>
+The purpose of this image classification model is to provide a quick and accessible tool for gardeners, botanists, and plant enthusiasts to identify different varieties of Elephant Ears based on a simple photograph. By recognizing the unique patterns, colors, and shapes of the leaves, the model helps users learn more about these stunning plants and promotes engagement with tropical horticulture.
 
 ---
 
-## ⚙️ Model Training
-
-Trained on **Teachable Machine** using carefully selected hyperparameters to balance learning speed and convergence quality across all 20 plant classes.
+## 🌱 Plant Species Gallery
 
 <div align="center">
+  <i>Click on any image to enlarge • 20 unique varieties showcased</i>
+</div>
 
-| Hyperparameter | Value |
-|:--------------:|:-----:|
-| 🔁 Epochs | `100` |
-| 📦 Batch Size | `16` |
-| 📈 Learning Rate | `0.001` |
-| 🖼️ Images per Class | `250+` |
-| 🌿 Total Classes | `20` |
+| | | |
+|:-------------------------:|:-------------------------:|:-------------------------:|
+| **1. Black Coral**<br>*Colocasia esculenta 'Black Coral'*<br><img src="Images/black_coral2.jpg" width="250" alt="Black Coral"> | **2. Black Magic**<br>*Colocasia esculenta 'Black Magic'*<br><img src="Images/Black_Magic.jpg" width="250" alt="Black Magic"> | **3. White Lava**<br>*Colocasia esculenta 'White Lava'*<br><img src="Images/White_Lava.jfif" width="250" alt="White Lava"> |
+| **Dramatic, deep purple-black leaves with a glossy, metallic sheen.** | **Large, heart-shaped leaves maturing to velvety purple-black.** | **Dark green leaves with creamy-white central "lava flow" variegation.** |
+
+| | | |
+|:-------------------------:|:-------------------------:|:-------------------------:|
+| **4. Redemption**<br>*Alocasia 'Redemption'*<br><img src="Images/Redemption.jpg" width="250" alt="Redemption"> | **5. Coffee Cups**<br>*Colocasia esculenta 'Coffee Cups'*<br><img src="Images/coffe_cups.jpg" width="250" alt="Coffee Cups"> | **6. Mojito**<br>*Colocasia esculenta 'Mojito'*<br><img src="Images/Mojitoo.jpg" width="250" alt="Mojito"> |
+| **Striking variegation with dark/light greens, silver, and creamy-white.** | **Cupped leaves hold water like coffee cups; deep green with purple markings.** | **Unpredictable splotchy variegation in purple, black, and cream.** |
+
+| | | |
+|:-------------------------:|:-------------------------:|:-------------------------:|
+| **7. Blue Hawaii**<br>*Colocasia esculenta 'Blue Hawaii'*<br><img src="Images/Blue_Hawaii.jpg" width="250" alt="Blue Hawaii"> | **8. Badjang**<br>*Likely Colocasia gigantea cultivar*<br><img src="Images/badjang.jpg" width="250" alt="Badjang"> | **9. Pink China**<br>*Colocasia esculenta 'Pink China'*<br><img src="Images/china_pink.png" width="250" alt="Pink China"> |
+| **Dusty blue-green leaves with prominent purple veins.** | **Huge, robust stature with enormous solid green leaves.** | **Matte green leaves contrasted by bright pink leaf stalks (petioles).** |
+
+| | | |
+|:-------------------------:|:-------------------------:|:-------------------------:|
+| **10. Illustris**<br>*Colocasia esculenta 'Illustris'*<br><img src="Images/Illustris.jpg" width="250" alt="Illustris"> | **11. Metallica**<br>*Alocasia 'Metallica'*<br><img src="Images/Metallica.jpg" width="250" alt="Metallica"> | **12. Fontanesii**<br>*Colocasia esculenta 'Fontanesii'*<br><img src="Images/fontanesii.jpg" width="250" alt="Fontanesii"> |
+| **Black-green leaves with bright green veins and "painted" effect.** | **Thick, leathery leaves with a distinct metallic steely-blue sheen.** | **Dramatic jet-black stems holding large, glossy green leaves.** |
+
+| | | |
+|:-------------------------:|:-------------------------:|:-------------------------:|
+| **13. Green Velvet**<br>*Alocasia 'Green Velvet'*<br><img src="Images/Green_Velvet.jpg" width="250" alt="Green Velvet"> | **14. Hilo Beauty**<br>*Alocasia 'Hilo Beauty'*<br><img src="Images/Hilo_Beauty.jfif" width="250" alt="Hilo Beauty"> | **15. Waikiki**<br>*Colocasia esculenta 'Waikiki'*<br><img src="Images/waikiki.jpg" width="250" alt="Waikiki"> |
+| **Rich deep green, velvety heart-shaped leaves with pale veins.** | **Random speckling of creamy-white on dark green background.** | **Chartreuse to golden-yellow leaves with dark burgundy center.** |
+
+| | | |
+|:-------------------------:|:-------------------------:|:-------------------------:|
+| **16. Pharaoh's Mask**<br>*Alocasia 'Pharaoh's Mask'*<br><img src="Images/mask2.jpg" width="250" alt="Pharaoh's Mask"> | **17. Nancy's Revenge**<br>*Colocasia esculenta 'Nancy's Revenge'*<br><img src="Images/revenge2.jfif" width="250" alt="Nancy's Revenge"> | **18. Lime Zinger**<br>*Xanthosoma sagittifolium 'Lime Zinger'*<br><img src="Images/Lime_Zinger.jpg" width="250" alt="Lime Zinger"> |
+| **Elongated leaves with silvery-green veins resembling ancient art.** | **Creamy white/yellow leaf centers contrasting with dark green edges.** | **Bright, electrifying chartreuse leaves for neon color pop.** |
+
+| | | |
+|:-------------------------:|:-------------------------:|:-------------------------:|
+| **19. Elena**<br>*Colocasia esculenta 'Elena'*<br><img src="Images/Elena.jpg" width="250" alt="Elena"> | **20. Regal Shields**<br>*Alocasia 'Regal Shields'*<br><img src="Images/Regal_Shields.jpg" width="250" alt="Regal Shields"> | |
+| **Deep, dark purple velvety leaves; compact and vigorous grower.** | **Dark purple-green shield leaves with metallic sheen and light veins.** | |
+
+---
+
+## ⚙️ Model Training Details
+
+The model was trained using **Teachable Machine** with the following hyperparameters:
+
+| Parameter | Value |
+|-----------|-------|
+| **Epochs** | 100 |
+| **Batch Size** | 16 |
+| **Learning Rate** | 0.001 |
+| **Images per Class** | Minimum 250 |
+| **Total Classes** | 20 |
+
+---
+
+## 📊 Model Evaluation
+
+### Confusion Matrix
+*Visual representation of model predictions vs. actual classes*
+
+<div align="center">
+  <img src="Model_Evaluation/confusion_matrix.png" width="600" alt="Confusion Matrix">
+  <p><i>Figure 1: Confusion matrix showing classification results across all 20 classes</i></p>
+</div>
+
+---
+
+### Accuracy per Class
+*Individual class performance metrics*
+
+<div align="center">
+  <img src="Model_Evaluation/accuracy_per_class.png" width="600" alt="Accuracy per Class">
+  <p><i>Figure 2: Bar chart displaying accuracy for each Elephant Ear variety</i></p>
+</div>
+
+---
+
+### Overall Model Accuracy
+
+<div align="center">
+  <img src="Model_Evaluation/overall_model_accuracy.png" width="400" alt="Overall Model Accuracy">
+  
+  <h2>⭐ 100% Training Accuracy ⭐</h2>
+  <p><i>Note: Perfect training accuracy suggests potential overfitting (see reflection section)</i></p>
+</div>
+
+---
+
+## 🧪 Model Testing
+
+*Real-world predictions on unseen images*
+
+<div align="center">
+  
+| Test Image | Prediction | Test Image | Prediction |
+|:----------:|:----------:|:----------:|:----------:|
+| <img src="Model_testing/Black_Magic.png" width="200" alt="Black Magic Test"> | **Black Magic** | <img src="Model_testing/Black_Coral.png" width="200" alt="Black Coral Test"> | **Black Coral** |
+| <img src="Model_testing/Green_Velvet.png" width="200" alt="Green Velvet Test"> | **Green Velvet** | <img src="Model_testing/Hilo_Beauty.png" width="200" alt="Hilo Beauty Test"> | **Hilo Beauty** |
+| <img src="Model_testing/Illustris.png" width="200" alt="Illustris Test"> | **Illustris** | <img src="Model_testing/Metallica.png" width="200" alt="Metallica Test"> | **Metallica** |
+| <img src="Model_testing/Mojito.png" width="200" alt="Mojito Test"> | **Mojito** | <img src="Model_testing/Nancy's Revenge.png" width="200" alt="Nancy's Revenge Test"> | **Nancy's Revenge** |
+| <img src="Model_testing/Redemption.png" width="200" alt="Redemption Test"> | **Redemption** | <img src="Model_testing/White_Lava" width="200" alt="White Lava Test"> | **White Lava** |
 
 </div>
 
 ---
 
-## 📊 Evaluation & Results
+## 💭 Reflection & Analysis
 
-<div align="center">
+### 1. How did the number of images per class affect your model’s accuracy?
 
-```
-╔══════════════════════════════════════╗
-║                                      ║
-║        TRAINING ACCURACY             ║
-║                                      ║
-║              100%                    ║
-║                                      ║
-╚══════════════════════════════════════╝
-```
+> The number of images per class didn't really matter here — even classes with fewer samples scored perfectly. That usually means the model just memorized the images instead of actually learning. So in this case, sample size didn't affect accuracy because the model was overfitted.
 
-</div>
+### 2. Which plant species were most commonly misclassified and why?
 
-> ⚠️ **Note on Overfitting:** Perfect training accuracy suggests the model may have memorized the training data rather than learning generalizable patterns. This is a critical consideration when deploying to real-world images outside the training distribution. See the [Reflection](#-reflection--analysis) section for full analysis.
+> **Elena** and **Lime Zinger** were likely misclassified because they share similar visual traits — like leaf color, variegation patterns, or shape — with other varieties. When plants look alike, the model gets confused and predicts the wrong class.
 
----
+### 3. How did changing the epochs, batch size, or learning rate affect the training results?
 
-## 🧪 Real-World Testing
+> Running 100 epochs with a batch size of 16 and a 0.001 learning rate likely caused overfitting — the model memorized the training data instead of learning patterns, which explains the perfect accuracy scores but poor performance in the confusion matrix.
 
-Predictions on **unseen, out-of-sample images** to evaluate generalization beyond the training set.
+### 4. What challenges did you encounter during dataset collection and labeling?
 
-<div align="center">
+> The challenges I encountered were:
+> - Plants looking too similar (like Elena and Lime Zinger)
+> - Inconsistent photo quality from webcam uploads
+> - Uneven sample sizes across classes
 
-| Plant | Prediction | Result |
-|:------|:----------:|:------:|
-| Black Magic | Black Magic | ✅ Correct |
-| Black Coral | Black Coral | ✅ Correct |
-| Green Velvet | Green Velvet | ✅ Correct |
-| Hilo Beauty | Hilo Beauty | ✅ Correct |
-| Illustris | Illustris | ✅ Correct |
-| Metallica | Metallica | ✅ Correct |
-| Mojito | Mojito | ✅ Correct |
-| Nancy's Revenge | Nancy's Revenge | ✅ Correct |
-| Redemption | Redemption | ✅ Correct |
-| White Lava | White Lava | ✅ Correct |
+### 5. If you were to improve your model, what specific changes would you make and why?
 
-**10 / 10 Correct on Out-of-Sample Test Set**
-
-</div>
-
----
-
-## 🔍 Reflection & Analysis
-
-<details>
-<summary><strong>1. How did the number of images per class affect accuracy?</strong></summary>
-
-<br/>
-
-The number of images per class didn't really matter here — even classes with fewer samples scored perfectly. That usually means the model just **memorized the images** instead of actually learning. So in this case, sample size didn't affect accuracy because the model was overfitted.
-
-</details>
-
-<details>
-<summary><strong>2. Which species were most commonly misclassified and why?</strong></summary>
-
-<br/>
-
-**Elena** and **Lime Zinger** were likely misclassified because they share similar visual traits — like leaf color, variegation patterns, or shape — with other varieties. When plants look alike, the model gets confused and predicts the wrong class.
-
-</details>
-
-<details>
-<summary><strong>3. How did changing epochs, batch size, or learning rate affect results?</strong></summary>
-
-<br/>
-
-Running **100 epochs** with a batch size of **16** and a learning rate of **0.001** likely caused overfitting — the model memorized the training data instead of learning generalizable patterns. This explains the perfect accuracy scores but variable performance on unseen images.
-
-</details>
-
-<details>
-<summary><strong>4. What challenges did you encounter during dataset collection and labeling?</strong></summary>
-
-<br/>
-
-The main challenges were:
-- **Visually similar plants** (like Elena and Lime Zinger)
-- **Inconsistent photo quality** from webcam uploads
-- **Uneven sample sizes** across classes
-
-All of which made it harder for the model to learn reliable distinguishing features.
-
-</details>
-
-<details>
-<summary><strong>5. If you were to improve this model, what changes would you make?</strong></summary>
-
-<br/>
-
-The first priority would be **improving the images** — balancing the number of samples per class and ensuring consistent lighting, angles, and backgrounds. Better quality and variety of training images would help the model learn actual distinguishing features instead of memorizing and overfitting to specific photographs.
-
-</details>
+> If I were to improve my model, I would start by **improving the images** — balancing the number of samples per class and ensuring consistent lighting, angles, and backgrounds. Better quality and variety would help the model learn actual features instead of memorizing and overfitting.
 
 ---
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2d4a2d&height=120&section=footer&fontColor=d4e8cc" width="100%"/>
-
-*Thank you for exploring the Elephant Ear Classifier*
-
-**For questions or contributions, open an issue or submit a pull request** 🌿
+  
+  **Thank you for exploring the Ornamental Elephant Ear Image Classifier!** 🌿📸
+  
+  *For questions or contributions, please open an issue or submit a pull request.*
+  
+  [⬆ Back to Top](#ornamental-elephant-ear-image-classification)
 
 </div>
