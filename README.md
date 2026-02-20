@@ -98,13 +98,13 @@ Scientific Name: Colocasia esculenta 'Waikiki'
 Description: A vibrant and colorful variety with chartreuse to golden-yellow leaves that are dramatically splashed with a dark burgundy or black center. The contrast is absolutely stunning.
 
 ### 16. Pharaoh’s Mask
-<img src="Images/Pharoah's_Mask2.jfif" width="300">
+<img src="Images/mask2.jpg" width="300">
 Common Name: Pharaoh's Mask Elephant Ear
 Scientific Name: Alocasia 'Pharaoh's Mask'
 Description: An Alocasia with uniquely shaped, elongated leaves that are deeply lobed. The dark green leaves are marked with a prominent silvery-green central vein and lighter side veins, resembling ancient Egyptian art.
 
 ### 17. Nancy’s Revenge
-<img src="Images/Nancy's_Revenge.jfif" width="300">
+<img src="Images/revenge2.jfif" width="300">
 Common Name: Nancy's Revenge Elephant Ear
 Scientific Name: Colocasia esculenta 'Nancy's Revenge'
 Description: A beautiful variegated plant where the center of the leaf, along the midrib, turns a creamy white or yellow as the leaf matures, contrasting with the dark green edges.
