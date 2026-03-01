@@ -136,6 +136,9 @@ The model was trained using **Teachable Machine** with the following hyperparame
 
 </div>
 
+## Export Model
+### Google Drive Link
+#### https://drive.google.com/drive/folders/1rWiJxOWeVEc5rIkxPByBU6ENCuVi6a8q?usp=drive_link
 ---
 
 ## 💭 Reflection & Analysis
